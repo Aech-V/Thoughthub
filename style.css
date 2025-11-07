@@ -116,6 +116,51 @@ main h1{
     color: #ffc726;
 }   
 
+.signup{
+    padding: 9px 36px 36px 36px;
+    margin: 36px 0 0 0;
+    border-radius: 4.5px;
+    background-color: #2f1c1c;
+}
+
+.signup p{
+    margin: 18px 0;
+    background-color: #2f1c1c;
+}
+
+.sign{
+    font-family: Cosmica, Helvetica, sans-serif;
+    font-size: 36px;
+    line-height: 47px;
+}
+
+.email{
+    font-family: JetBrains, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.line{
+    border-bottom: 2px solid #f74239;
+    width: 70%;
+    margin: 9px 0;
+    height: 45px;
+    padding: 1px 14px 1px 14px;
+    background-color: #2f1c1c;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+}
+
+.signup button{
+    margin-left: 40px;
+    padding: 7px 18px;
+    border-radius: 27px;
+    font-family: JetBrains, Helvetica, sans-serif;
+    background-color: #e03131;
+    border: 1px solid  #e03131;
+    font-size: 15px;
+}
+
 .details{
     border-top: 2px solid  #7B6E68;
     padding: 36px 0 0 0;
